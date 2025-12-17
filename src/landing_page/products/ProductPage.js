@@ -7,7 +7,7 @@ function ProductPage() {
     return ( 
         <>
             <Hero />
-            <LeftSection imageURL="media/images/kite.png" productName="Kite" productDescription="Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant Ul, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices." tryDemo="http://localhost:3002" learnMore="" googlePlay="" appStore="" />
+            <LeftSection imageURL="media/images/kite.png" productName="Kite" productDescription="Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant Ul, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices." tryDemo="https://zerodha-dashboard-dusky.vercel.app/" learnMore="" googlePlay="" appStore="" />
             
 
             <RightSection imageURL="media/images/console.png" productName="Console mobile" productDescription="The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations." tryDemo="" learnMore="" googlePlay="" appStore=""  />
